@@ -1,0 +1,65 @@
+body {
+  font-family: Arial;
+  background: #f2f2f2;
+}
+
+.app {
+  text-align: center;
+  padding: 20px;
+}
+
+.job-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.job-card {
+  background: white;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-left: 5px solid transparent;
+  border-radius: 8px;
+}
+
+.job-card.featured {
+  border-left: 5px solid teal;
+}
+
+.logo {
+  width: 60px;
+}
+
+.top {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.badge {
+  padding: 5px 10px;
+  font-size: 12px;
+  border-radius: 20px;
+  color: white;
+}
+
+.badge.new {
+  background: teal;
+}
+
+.badge.featured {
+  background: black;
+}
+
+.skills {
+  display: flex;
+  gap: 10px;
+}
+
+.skill {
+  background: #eef;
+  padding: 5px 10px;
+  border-radius: 5px;
+}
